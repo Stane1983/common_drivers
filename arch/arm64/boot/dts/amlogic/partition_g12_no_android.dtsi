@@ -1,0 +1,36 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Copyright (c) 2019 Amlogic, Inc. All rights reserved.
+ */
+
+/ {
+    partitions: partitions{
+		parts = <4>;
+		part-0 = <&logo>;
+		part-1 = <&recovery>;
+		part-2 = <&ce_flash>;
+		part-3 = <&ce_storage>;
+		logo:logo{
+			pname = "logo";
+			size = <0x0 0x800000>;
+			mask = <1>;
+		};
+		recovery:recovery{
+			pname = "recovery";
+			size = <0x0 0x8000000>;
+			mask = <1>;
+		};
+		ce_flash:ce_flash
+		{
+			pname = "CE_FLASH";
+			size = <0x0 0x20000000>;
+			mask = <1>;
+		};
+		ce_storage:ce_storage
+		{
+			pname = "CE_STORAGE";
+			size = <0xffffffff 0xffffffff>;
+			mask = <4>;
+		};
+	};
+};/* end of / */

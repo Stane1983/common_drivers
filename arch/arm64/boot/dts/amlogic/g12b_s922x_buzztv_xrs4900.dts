@@ -1,5 +1,7 @@
 #include "g12b_a311d_w400_linux.dts"
 #include "coreelec_g12b_common.dtsi"
+#include "partition_g12_no_android.dtsi"
+
 
 / {
 	model = "BuzzTV XRS4900";

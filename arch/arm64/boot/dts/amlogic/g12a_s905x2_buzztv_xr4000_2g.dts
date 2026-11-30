@@ -1,4 +1,5 @@
 #include "g12a_s905x2_2g.dts"
+#include "partition_g12_no_android.dtsi"
 
 / {
 	model = "BuzzTV XR4000";
